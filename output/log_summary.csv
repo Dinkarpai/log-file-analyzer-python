@@ -1,0 +1,8 @@
+Metric,Value
+INFO Count,4
+WARNING Count,2
+ERROR Count,3
+
+Top Error Message,Occurrences
+Database connection failed,2
+API timeout occurred,1
